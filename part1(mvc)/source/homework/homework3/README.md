@@ -9,4 +9,4 @@
 ## 4. Да се създаде [проект Конзолен](https://github.com/vakovsky/11/blob/main/docs/projects_ver2_f2.pdf) в решението по подобие на workshop1.
 ### 4.1 Да се създаде [Изглед за модела с подходящо име, вид и функционалност](https://github.com/vakovsky/11/blob/main/part1(mvc)/source/homework/homework3/View.png).
 ### 4.2 Да се създаде Контролер с операция за логване. https://www.thegeekdiary.com/login-command-examples-in-linux/
-[//]: ### 4.3 Да се добавят в Контролера операции за сериализация и десериализация в и от JSON.
+
